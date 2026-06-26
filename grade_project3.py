@@ -22,7 +22,7 @@ import subprocess
 
 from utils import *
 
-KM_TIMEOUT = 300
+KM_TIMEOUT = 600
 
 class grader_project3():
     def __init__(self, logger, asuid):
